@@ -1,5 +1,3 @@
-tap "homebrew/services"
-
 brew "awscli"
 brew "direnv"
 brew "fzf"
