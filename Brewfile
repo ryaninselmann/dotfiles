@@ -22,6 +22,7 @@ cask "google-chrome"
 cask "iterm2"
 cask "macdown-3000"
 cask "mimestream"
+cask "miniconda"
 cask "rectangle"
 cask "session-manager-plugin" # aws session manager
 cask "sublime-text"
