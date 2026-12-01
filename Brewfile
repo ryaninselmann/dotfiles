@@ -1,23 +1,29 @@
 tap "homebrew/services"
 
+brew "awscli"
 brew "direnv"
 brew "fzf"
 brew "gh"
 brew "jq"
 brew "mas" # Enables mas command for installing app store software
 brew "powerlevel10k"
+brew "python"
+brew "rustup"
 brew "tmux"
 brew "uv" # allows uvx command to run python package as a tool without installing
 
 cask "1password"
 cask "araxis-merge"
+cask "blender"
 cask "claude-code@latest"
+cask "firefox"
 cask "fork"
 cask "google-chrome"
 cask "iterm2"
 cask "macdown-3000"
 cask "mimestream"
 cask "rectangle"
+cask "session-manager-plugin" # aws session manager
 cask "sublime-text"
 cask "visual-studio-code"
 cask "zoom"
@@ -27,4 +33,3 @@ mas "Slack", id: 803453959
 mas "Xcode", id: 497799835
 
 vscode "editorconfig.editorconfig"
-vscode "monokai.theme-monokai-pro-vscode"
