@@ -1,11 +1,3 @@
 {
-  "highlight_line": true,
   "show_encoding": true,
-  "color_scheme": "Monokai Pro.sublime-color-scheme",
-  "ignored_packages":
-  [
-		"Vintage",
-  ],
-  "theme": "auto",
-  "index_files": true,
 }
