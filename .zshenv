@@ -18,4 +18,4 @@ path=('/Applications/Araxis Merge.app/Contents/Utilities' $path)
 
 # Rust
 # Created by rustup-init
-. "$HOME/.cargo/env"
+[[ -r "$HOME/.cargo/env" ]] && . "$HOME/.cargo/env"
