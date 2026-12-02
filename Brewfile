@@ -33,3 +33,4 @@ mas "Slack", id: 803453959
 mas "Xcode", id: 497799835
 
 vscode "editorconfig.editorconfig"
+vscode "tailscale.vscode-tailscale"
