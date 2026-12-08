@@ -1,6 +1,6 @@
 {
   "env": {
-    "CLAUDE_CODE_PACKAGE_MANAGER_AUTO_UPDATE": 1
+    "CLAUDE_CODE_PACKAGE_MANAGER_AUTO_UPDATE": "1"
   },
   "hooks": {
     "Notification": [
@@ -115,5 +115,6 @@
     "enabled": true
   },
   "effortLevel": "high",
-  "tui": "fullscreen"
+  "tui": "fullscreen",
+  "theme": "auto"
 }

@@ -113,3 +113,6 @@ fi
 unset __conda_setup
 # <<< conda initialize <<<
 
+
+# Present a widely-known TERM to remote hosts (avoids monochrome prompts with xterm-ghostty)
+alias ssh='TERM=xterm-256color ssh'
