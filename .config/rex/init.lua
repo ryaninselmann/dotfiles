@@ -1,0 +1,3 @@
+-- Rex config, migrated from tmux, Ghostty and iTerm2.
+-- None of those sources bind a key that Rex can take over, so Rex's defaults stay as they are.
+-- cmd+k keeps opening the session picker (Rex default), by choice.
